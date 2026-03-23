@@ -13,8 +13,14 @@ This repository is a clean exploration space for advanced matcher settings and r
 
 1. This is not the production admin workflow repository.
 2. This repo does not replace the operational rollout and safeguards in the main tool.
-3. This repo is not a broad UI redesign effort by d3. Tht.
-3. This repo is not a broad UI redub3. This repo is not a broad UI redub3. This re `3. This repo is not a broad UI redub3. Tfl3. Thimpt3. This repo is not a b/p3. This repo is not a broad UI redub3. This repo is not a broad UI redub3. This re `3. This repo is not a bry for context.
+3. This repo is not a broad UI redesign effort by default.
+
+## Initial Seed Content
+
+- `.github/prompts/plan-repo-split-decision.prompt.md`
+- `.github/prompts/plan-simplify-admin-workflow.prompt.md`
+- `.github/prompts/plan-advanced-matcher-settings.prompt.md`
+- Additional planning prompts copied from the operational repository for context.
 
 ## Next Steps
 
